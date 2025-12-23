@@ -1,0 +1,59 @@
+===================================
+Health Check at Tue Dec 23 12:06:36 IST 2025
+-----------------------------------
+CPU Load:
+ 06:36:36 up 7 min,  1 user,  load average: 0.01, 0.02, 0.00
+Memory Usage (MB):
+               total        used        free      shared  buff/cache   available
+Mem:            7795         492        6948           3         506        7303
+Swap:           2048           0        2048
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         476G  361G  116G  76% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            3.9G   76K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.7M  3.8G   1% /init
+none            3.9G  528K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             476G  361G  116G  76% /mnt/c
+tmpfs           780M   20K  780M   1% /run/user/1000
+===================================
+===================================
+Health Check at Tue Dec 23 12:24:00 IST 2025
+-----------------------------------
+CPU Load:
+ 06:54:00 up 26 min,  1 user,  load average: 0.02, 0.03, 0.00
+Memory Usage (MB):
+               total        used        free      shared  buff/cache   available
+Mem:            7795         497        6897           3         556        7297
+Swap:           2048           0        2048
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         476G  361G  115G  76% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            3.9G   84K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.7M  3.8G   1% /init
+none            3.9G  528K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             476G  361G  115G  76% /mnt/c
+tmpfs           780M   20K  780M   1% /run/user/1000
+===================================
+===================================
+Health Check at Tue Dec 23 12:24:47 IST 2025
+-----------------------------------
+CPU Load:  0.04
+Disk Usage: 1%
+System Status: OK
+===================================
